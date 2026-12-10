@@ -52,22 +52,23 @@ th{
 		margin-top:20px;
 		width:200px;	
 		margin: 10px auto 5px auto;	
+		color: white;
 		
 		}
-		
+		a:link{
+			color: white;
+		}
+		a:visited{
+			color: white;
+		}
 		a:hover{
 		background-color:#b7c9bb;
 		color:while;
 		}
 		
-		a:visited{
-			color: white;
-		}
 		
-		a
-		:link{
-			color: white;
-		}
+		
+		
 		
 		a:active{
 			color: white;;
