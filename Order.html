@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+	<head>
+		<title>Order</title>
+		<meta charset="UTF-8"/>
+		<link rel="stylesheet" href="NavigationDesign.css">
+		<style>
+		body{
+		font-family:sans-serif;
+		}
+		
+		/*titles*/
+		h1, h2{
+		color:#2d4a3e;
+		text-align:center;
+		font-size:30px;
+		}
+
+		/*2 info & buy*/
+		fieldset{
+		border:2px solid #c1724f;
+		background-color:#eeeeee;
+		border-radius:30px;
+		font-size:25px;
+		}
+		
+		/*2 info & buy*/
+		legend{
+		color:#c1724f;
+		font-weight:bold;
+		font-size:30px;
+		text-align:center;
+		padding-bottom:20px;
+		}
+		
+		/*info + radio + checkbox +submit*/
+		input{
+		border:none;
+		padding:10px;
+		border-radius:15px;
+		background-color:#eee3de;
+		width:300px;
+		}
+		
+		/*chooseing the plant*/
+		select{
+		background-color:#eee3de;
+		border:none;
+		border-radius:8px;
+		padding:10px;
+		width:300px;
+		}
+		
+		/*select, chooseing the plant*/
+		option{
+		background-color:#b6c0bc;
+		font-size:20px;
+		}
+		
+		</style>
+	</head>
+	<body>
+		<nav>
+		<a href="index.html">الصفحة الرئيسية</a> |
+			<a href="Plants.html">قسم النباتات</a> |
+            <a href="CommonProblems.html">مشاكل شائعة</a> |
+	        <a href="Order.html" class="active">قسم الشراء</a> |
+	        <a href="SuccessStories.html">قصص النجاح</a> |
+			<a href="AboutUs.html">من نحن</a> |
+			<a href="ContactUs.html">تواصل معنا</a>
+		</nav>
+		<br/>
+	<h1>قسم الشراء ​🛒</h1>
+	<h2>يرجى ملء بيانات شحنة الشراء</h2>
+	
+	
+		<form action="Message.html">
+		
+			<fieldset>
+				<legend>بيانات المشتري</legend>
+			الاسم الكامل: <br/><input type="text" name="full_name" placeholder="👤" required/>
+				<br/>
+				<br/>
+			الايميل: <br/><input type="text" name="email" placeholder="✉️" required/>
+				<br/>
+				<br/>
+			رقم الهاتف: <br/><input type="text" name="phone_number" placeholder="📞" required/>
+				<br/>
+				<br/>
+			العنوان: <br/><input type="text" name="address" placeholder="📍" required/>
+				<br/>
+				<br/>
+			</fieldset>
+			
+			<br/>
+			
+			<fieldset>
+				<legend>قسم الشراء</legend>
+			نوع النبتة:
+				<select name="plants">
+					<option value="geranium">نبتة إبرة الراعي</option>
+					<option value="pothos">نبتة البوتس الذهبية</option>
+					<option value="snake">نبتة الثعبان</option>
+					<option value="spider">نبتة العنكبوت</option>
+					<option value="tuxedo">نبتة هيدرانجيا توكسيدو</option>
+					<option value="fittonia">نبتة الفيتونيا</option>
+					<option value="goeppertiaornata">نبتة الكالاتيا المخططة</option>
+					<option value="maranta">نبتة الصلاة</option>
+					<option value="selaginella">نبتة السلاجينيلا</option>
+					<option value="Monstera">نبتة المونستيرا</option>
+					<option value="Alocasia Polly">نبتة أذن الفيل</option>
+				</select>
+				<br/>
+				<br/>
+			العدد: <input type="number" min="1" max="50" value="1" style="width:70px;"/>
+			<br/>
+			<br/>
+			
+			حجم النبتة:<br/>
+			<input type="radio" name="size" value="large"/> كبير (15JOD) <br/>
+			<input type="radio" name="size" value="medium"/> متوسط (10JOD) <br/>
+			<input type="radio" name="size" value="small"/> صغير (5JOD) <br/>
+			<br/>
+			<br/>
+			مادة وعاء الزراعة: (5JOD)<br/>
+			<input type="radio" name="type" value="wood"/> خشب <br/>
+			<input type="radio" name="type" value="glass"/> زجاج <br/>
+			<input type="radio" name="type" value="plastic"/> بلاستك <br/>
+			<input type="radio" name="type" value="clay"/> فخار <br/>
+			<br/>
+				<br/>
+			
+			أدوات إضافية: (7JOD)<br/>
+				<input type="checkbox" name="tool1" value="gloves"/>
+				<img src="photos/gloves.png" alt="قفازات زراعية " width="100px"/><br/>
+				
+				<input type="checkbox" name="tool2" value="fertilizer"/>
+				<img src="photos/fertilizer.png" alt="سماد عضوي" width="100px"/><br/>
+				
+				<input type="checkbox" name="tool3" value="pruner"/>
+				<img src="photos/pruner.png" alt="مقص تقليم الأوراق" width="100px"/><br/>
+				
+				<input type="checkbox" name="tool5" value="spray_bottle"/>
+				<img src="photos/spray_bottle.png" alt="بخاخ ماء" width="100px"/><br/><br/>
+				
+				<input type="checkbox" name="tool4" value="pebbles"/>
+				<img src="photos/pebbles.png" alt="حصى ملونة" width="100px"/><br/>
+				
+				
+				<br/>
+				<br/>
+			</fieldset>
+			
+			
+			<div style="text-align:center;">
+				<input type="submit" value="إتمام الشراء" 
+				style="
+				font-family:sans-serif;
+				margin:20px; 
+				font-size:20px;
+				background-color:#2d4a3e;
+				border-radius:10px;
+				padding-left:50px;
+				padding-right:50px;
+				color:white;"/>
+			</div>
+			
+			</form>
+		</body>
+	</html>
