@@ -1,0 +1,40 @@
+/* تطبيق قواعد أساسية على جميع العناصر */
+* {
+   box-sizing: border-box;
+}
+/* إعداد الصفحة */
+html {
+   width: 100%;
+   scroll-behavior: smooth;
+}
+body {
+   margin: 0;
+   width: 100%;
+   min-height: 100vh;
+}
+/* الصور */
+img {
+   max-width: 100%;
+   height: auto;
+}
+/* الفيديو */
+video {
+   max-width: 100%;
+   height: auto;
+}
+/* منع النصوص الطويلة من تجاوز حدود العناصر */
+p, h1, h2, h3 {
+   overflow-wrap: break-word;
+}
+/* إعداد الشاشات الصغيرة */
+@media (max-width: 600px) {
+   body {
+       font-size: 14px;
+   }
+}
+/* إعداد التابلت */
+@media (min-width: 601px) and (max-width: 1024px) {
+   body {
+       font-size: 16px;
+   }
+}
