@@ -49,15 +49,11 @@ p, h1, h2, h3 {
        display: flex;
        flex-wrap: wrap;
        justify-content: center;
+	   align-items: center;
        gap: 12px;
        padding: 10px;
    }
-   nav a {
-       margin: 4px;
-       padding: 10px 14px;
-       max-width: 100%;
-   }
-   nav button {
+   nav a, nav button {
 	   margin: 0;
        max-width: 100%;
 	   box-sizing: border-box;
