@@ -7,7 +7,6 @@ body{
 
 div{
 	border-right:20px solid #c1724f;
-	border-left:20px;
 	border-radius:10px;
 	padding:15px;
 	margin-bottom:50px;
@@ -15,7 +14,7 @@ div{
 	background-color:#eaeaea;
 	/*2smaller border*/
 		max-width:800px;
-		margin:0 auto 24px auto;
+		margin:0 auto 24px ;
 }
 
 a{
