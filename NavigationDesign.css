@@ -10,7 +10,7 @@
 		background-color:#b7c9bb;
 		}
 		
-		nav a.active{
+		nav a:active{
 		border-bottom:3px solid #b5774d;
 		padding-bottom:5px;
 		font-weight:bold;
