@@ -57,6 +57,11 @@ p, h1, h2, h3 {
        padding: 10px 14px;
        max-width: 100%;
    }
+   nav button {
+	   margin: 0;
+       max-width: 100%;
+	   box-sizing: border-box;
+   }
    section {
        margin-bottom: 20px;
    }
