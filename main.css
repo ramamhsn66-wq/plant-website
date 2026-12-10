@@ -30,6 +30,8 @@ p, h1, h2, h3 {
 @media (max-width: 600px) {
    body {
        font-size: 14px;
+	   padding-left: 16px;
+	   padding-right: 16px;
    }
 }
 /* إعداد التابلت */
